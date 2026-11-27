@@ -1,0 +1,255 @@
+/* ===== 90'lar web sitesi ===== */
+body {
+  margin: 0;
+  padding: 12px 12px 48px;
+  background-color: #000040;
+  background-image:
+    radial-gradient(#fff 1px, transparent 1px),
+    radial-gradient(#ff0 1px, transparent 1px),
+    radial-gradient(#0ff 1px, transparent 1px);
+  background-size: 53px 53px, 79px 79px, 107px 107px;
+  background-position: 0 0, 17px 31px, 41px 13px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  color: #000;
+}
+
+a { color: #0000ee; font-weight: bold; }
+a:visited { color: #551a8b; }
+a:hover { color: #ff0000; background: #ffff00; }
+
+.wrap {
+  max-width: 840px;
+  margin: 0 auto;
+  background: #c0c0c0;
+  padding: 10px 14px;
+  border: 4px ridge #e0e0e0;
+  box-shadow: 6px 6px 0 #000;
+}
+
+/* Baslik */
+.banner {
+  text-align: center;
+  background: #000080;
+  border: 4px outset #6a6aff;
+  padding: 6px 4px 8px;
+  position: relative;
+}
+h1.rainbow {
+  display: inline-block;
+  margin: 0 10px;
+  font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+  font-size: 46px;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #ff0000, #ff9900, #ffff00, #00ff00, #00ffff, #6666ff, #ff00ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(3px 3px 0 #000);
+}
+.star { color: #ffff00; font-size: 34px; vertical-align: middle; }
+.subtitle {
+  color: #00ffff;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-size: 16px;
+  font-style: italic;
+}
+.new {
+  position: absolute;
+  top: 6px; right: 8px;
+  background: #ff0000;
+  color: #ffff00;
+  font: bold 14px Arial, sans-serif;
+  padding: 2px 6px;
+  border: 2px outset #ff8080;
+  transform: rotate(8deg);
+}
+
+.ticker {
+  display: block;
+  margin-top: 8px;
+  background: #000;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  padding: 4px;
+  border: 3px inset #808080;
+}
+
+.rainbow-hr {
+  height: 6px;
+  margin: 12px 0;
+  background: linear-gradient(90deg, #f00, #f90, #ee0, #0c0, #0cf, #66f, #f0f, #f00);
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #404040;
+}
+
+/* Duzen */
+.layout { width: 100%; border-collapse: separate; }
+.side {
+  width: 150px;
+  background: #ffffcc;
+  border: 3px ridge #c0c0c0;
+  font-size: 15px;
+  text-align: center;
+}
+.side-title {
+  background: #800080;
+  color: #fff;
+  font: bold 13px Arial, sans-serif;
+  padding: 3px;
+  margin-bottom: 6px;
+  border: 2px outset #d070d0;
+}
+.side a { line-height: 1.9; text-decoration: underline; }
+
+.construction {
+  background: repeating-linear-gradient(45deg, #ffee00, #ffee00 8px, #000 8px, #000 16px);
+  padding: 4px;
+  font: bold 12px Arial, sans-serif;
+  border: 2px solid #000;
+}
+.construction { text-shadow: 0 0 2px #ffee00, 0 0 2px #ffee00, 0 0 4px #ffee00; }
+
+.counter {
+  background: #000;
+  color: #ff3030;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  padding: 5px;
+  border: 3px inset #808080;
+}
+.counter span {
+  display: inline-block;
+  background: #200000;
+  color: #ff2020;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 1px 4px;
+  border: 1px solid #ff2020;
+}
+
+.badge {
+  background: linear-gradient(#ffffff, #99ccff);
+  border: 3px outset #99ccff;
+  font: 11px Arial, sans-serif;
+  padding: 4px;
+}
+
+.blink { animation: blink 1s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+
+/* Win95 penceresi */
+.window {
+  background: #c0c0c0;
+  border: 3px outset #f0f0f0;
+  box-shadow: 4px 4px 0 #000;
+}
+.titlebar {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #fff;
+  font: bold 14px Arial, Helvetica, sans-serif;
+  padding: 3px 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tb-btns button {
+  width: 18px; height: 16px;
+  padding: 0; margin-left: 2px;
+  font-size: 10px; line-height: 1;
+}
+.menubar {
+  font: 13px Arial, sans-serif;
+  padding: 2px 6px;
+  border-bottom: 1px solid #808080;
+}
+.window-body { padding: 8px; }
+
+button {
+  background: #c0c0c0;
+  font: 14px Arial, Helvetica, sans-serif;
+  border: 2px outset #f0f0f0;
+  cursor: pointer;
+}
+button:active { border-style: inset; }
+button:disabled { color: #808080; cursor: default; }
+
+.chat {
+  height: 340px;
+  overflow-y: auto;
+  background: #fff;
+  border: 3px inset #808080;
+  padding: 6px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 15px;
+}
+.chat::-webkit-scrollbar { width: 16px; }
+.chat::-webkit-scrollbar-track { background: #e0e0e0; }
+.chat::-webkit-scrollbar-thumb { background: #c0c0c0; border: 2px outset #f0f0f0; }
+
+.msg { margin: 0 0 8px; word-wrap: break-word; white-space: pre-wrap; }
+.msg .who { font-weight: bold; }
+.msg.user .who { color: #0000cc; }
+.msg.bot .who { color: #cc0000; }
+.msg.err { color: #ff0000; }
+
+#form { display: flex; gap: 6px; margin-top: 8px; }
+#input {
+  flex: 1;
+  font: 15px "Courier New", Courier, monospace;
+  border: 3px inset #808080;
+  padding: 3px;
+  background: #fff;
+}
+#send { padding: 2px 14px; font-weight: bold; }
+
+.status {
+  margin: 0 8px 8px;
+  font: 12px Arial, Helvetica, sans-serif;
+  border: 1px inset #808080;
+  padding: 2px 4px;
+}
+
+.footer { text-align: center; font-size: 13px; margin: 6px 0 0; }
+.webring { color: #800000; font-weight: bold; }
+
+/* Gorev cubugu */
+.taskbar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  height: 32px;
+  background: #c0c0c0;
+  border-top: 2px outset #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px;
+  font: 13px Arial, sans-serif;
+}
+.taskbar .start { padding: 2px 10px; }
+.task-item {
+  flex: 1;
+  max-width: 200px;
+  padding: 3px 8px;
+  border: 2px inset #fff;
+  background: #d8d8d8;
+}
+.clock {
+  margin-left: auto;
+  padding: 3px 10px;
+  border: 1px inset #808080;
+}
+
+/* Dar ekranlar: menu ustte, sohbet altta */
+@media (max-width: 700px) {
+  body { padding: 6px 6px 48px; }
+  .layout, .layout tbody, .layout tr, .layout td { display: block; width: auto; box-sizing: border-box; }
+  .layout td { margin-bottom: 8px; }
+  .side { width: auto; }
+  .banner .star { display: none; }
+  h1.rainbow { font-size: 34px; margin: 0; }
+  .construction, .badge { display: none; }
+  .window { max-width: 100%; }
+  .menubar { display: none; }
+}

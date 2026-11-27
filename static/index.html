@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RetroBot 95 - Ana Sayfa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="modern.css">
+</head>
+<body data-era="1996">
+
+<!-- ================= 1996 ================= -->
+<div id="retro-page">
+  <div class="wrap">
+    <button type="button" id="to-modern" class="modernize">&#9889; MODERNLESTIR &#9889; &gt;&gt; 2030</button>
+
+    <div class="banner">
+      <span class="star blink">&#9733;</span>
+      <h1 class="rainbow">RetroBot 95</h1>
+      <span class="star blink">&#9733;</span>
+      <div class="subtitle">~ Internetin Ilk Yapay Zeka Arkadasi ~</div>
+      <span class="new blink">NEW!</span>
+    </div>
+
+    <marquee class="ticker" scrollamount="6">
+      *** Hosgeldiniz! *** Internetin gelecegi burada... *** En iyi Netscape Navigator 2.0 ile gorunur *** Ziyaretci defterimizi imzalamayi unutmayin! ***
+    </marquee>
+
+    <div class="rainbow-hr"></div>
+
+    <table class="layout" cellpadding="6" cellspacing="6">
+      <tr>
+        <td class="side" valign="top">
+          <div class="side-title">&#9660; MENU &#9660;</div>
+          <a href="#">&#9654; Ana Sayfa</a><br>
+          <a href="#">&#9654; Hakkimda</a><br>
+          <a href="#">&#9654; Linkler</a><br>
+          <a href="#">&#9654; Ziyaretci Defteri</a><br>
+          <a href="#">&#9654; E-posta</a><br>
+          <br>
+          <div class="construction">
+            <span class="blink">&#9888;</span><br>SAYFA<br>YAPIM<br>ASAMASINDA<br><span class="blink">&#9888;</span>
+          </div>
+          <br>
+          <div class="counter">
+            Siz <span id="counter">000042</span><br>numarali ziyaretcisiniz!
+          </div>
+          <br>
+          <div class="badge">Best viewed with<br><b>Netscape</b><br>Navigator</div>
+        </td>
+
+        <td valign="top">
+          <div class="window">
+            <div class="titlebar">
+              <span>&#128172; RetroBot 95 - Sohbet</span>
+              <span class="tb-btns"><button type="button" tabindex="-1">_</button><button type="button" tabindex="-1">&#9633;</button><button type="button" tabindex="-1">X</button></span>
+            </div>
+            <div class="menubar"><u>D</u>osya &nbsp; <u>D</u>uzen &nbsp; <u>G</u>orunum &nbsp; <u>Y</u>ardim</div>
+            <div class="window-body">
+              <div id="chat" class="chat" aria-live="polite"></div>
+              <form id="form" autocomplete="off">
+                <input id="input" type="text" maxlength="2000" placeholder="Mesajini yaz..." required>
+                <button id="send" type="submit">Gonder</button>
+              </form>
+            </div>
+            <div id="status" class="status">Hazir.</div>
+          </div>
+        </td>
+      </tr>
+    </table>
+
+    <div class="rainbow-hr"></div>
+    <p class="footer">
+      Bu sayfa en iyi <b>800x600</b> cozunurlukte ve <b>256 renk</b> ile gorunur.<br>
+      <span class="webring">&lt;&lt; Onceki | Web Halkasi | Sonraki &gt;&gt;</span><br>
+      &copy; 1996 RetroBot Inc. Tum haklari saklidir.
+    </p>
+  </div>
+
+  <div class="taskbar">
+    <button type="button" class="start" tabindex="-1"><b>&#10070; Baslat</b></button>
+    <span class="task-item">RetroBot 95 - Sohbet</span>
+    <span class="clock" id="clock">12:00</span>
+  </div>
+</div>
+
+<!-- ================= 2030 ================= -->
+<div id="modern-page" hidden>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="m-header">
+    <div class="m-brand"><span class="m-logo">&#9670;</span> RetroBot <b>2030</b></div>
+    <button type="button" id="to-retro" class="m-pill">&#8630; 1996'ya don</button>
+  </header>
+
+  <main class="m-main">
+    <section class="m-hero">
+      <span class="m-tag">Neural Core v30 &middot; cevrimici</span>
+      <h1>Gelecege hos geldin.</h1>
+      <p>1996'dan beri biraz gelistim. Artik sadece 56k modemle degil, dusunceyle de baglaniyorum.</p>
+    </section>
+
+    <section class="m-card">
+      <div id="m-chat" class="m-chat" aria-live="polite"></div>
+      <div class="m-chips">
+        <button type="button" class="m-chip">2030'da hayat nasil?</button>
+        <button type="button" class="m-chip">1996'daki halin nasildi?</button>
+        <button type="button" class="m-chip">Bana bir gelecek tahmini ver</button>
+      </div>
+      <form id="m-form" class="m-form" autocomplete="off">
+        <input id="m-input" type="text" maxlength="2000" placeholder="Bir sey sor..." required>
+        <button id="m-send" type="submit" aria-label="Gonder">&#8593;</button>
+      </form>
+    </section>
+  </main>
+</div>
+
+<!-- Zaman yolculugu gecis efekti -->
+<div id="warp" class="warp" aria-hidden="true"><span id="warp-text"></span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
